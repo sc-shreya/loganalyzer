@@ -1,0 +1,20 @@
+2026-04-18 11:00:05 INFO Server initialized
+2026-04-18 11:01:22 INFO Connection established to database
+2026-04-18 11:02:10 WARNING CPU usage high
+2026-04-18 11:03:45 ERROR Failed to fetch records
+2026-04-18 11:04:30 INFO Request received from 192.168.1.10
+2026-04-18 11:05:55 ERROR API response timeout
+2026-04-18 11:06:40 WARNING Low disk space
+2026-04-18 11:07:15 INFO User login from 192.168.1.11
+2026-04-18 11:08:50 ERROR Database connection failed
+2026-04-18 11:09:25 INFO Background job started
+2026-04-18 11:10:05 WARNING High memory usage
+2026-04-18 11:11:30 ERROR Failed to write to log file
+2026-04-18 11:12:00 INFO Request processed successfully
+2026-04-18 11:13:45 INFO User logout from 192.168.1.11
+2026-04-18 11:14:20 ERROR Unauthorized access attempt detected
+2026-04-18 11:15:10 WARNING Network latency high
+2026-04-18 11:16:55 INFO Cache cleared
+2026-04-18 11:17:35 ERROR Service unavailable
+2026-04-18 11:18:10 INFO Server health check passed
+2026-04-18 11:19:00 INFO Server running
