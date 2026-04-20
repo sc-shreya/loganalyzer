@@ -18,3 +18,19 @@
 2026-04-18 11:17:35 ERROR Service unavailable
 2026-04-18 11:18:10 INFO Server health check passed
 2026-04-18 11:19:00 INFO Server running
+2026-04-18 11:20:05 INFO New configuration loaded
+2026-04-18 11:21:12 WARNING Disk I/O spikes detected
+2026-04-18 11:22:45 ERROR Database connection failed
+2026-04-18 11:23:30 INFO User login from 192.168.1.15
+2026-04-18 11:24:55 ERROR SSL handshake failed
+2026-04-18 11:26:10 WARNING Swap memory usage above 80%
+2026-04-18 11:27:40 ERROR Database connection failed
+2026-04-18 11:28:15 INFO Data sync with slave server completed
+2026-04-18 11:29:50 ERROR Failed to update user profile
+2026-04-18 11:31:05 INFO Heartbeat signal sent to monitoring
+2026-04-18 11:32:20 WARNING Unusual traffic volume from 10.0.0.5
+2026-04-18 11:33:45 ERROR Internal Server Error (500)
+2026-04-18 11:35:10 INFO Backup process started
+2026-04-18 11:36:55 ERROR Database connection failed
+2026-04-18 11:38:20 WARNING Fan speed high - check cooling
+2026-04-18 11:40:00 INFO Server running
